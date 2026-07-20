@@ -7,6 +7,9 @@ requires-python = ">=3.13"
 dependencies = [
     "beam-client>=0.2.204",
     "boto3==1.34.34",
+    "docling>=2.113.0",
+    "docling-slim[standard]>=2.113.0",
+    "huggingface-hub[hf-xet]>=1.24.0",
     "packaging>=26.2",
     "supabase>=2.31.0",
 ]
